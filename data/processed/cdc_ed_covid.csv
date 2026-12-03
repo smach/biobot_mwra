@@ -1,6 +1,6 @@
 week_end,ed_pct_covid,ed_trend
-2022-10-01,3.23,
-2022-10-08,3.4,
+2022-10-01,3.23,Increasing
+2022-10-08,3.4,Increasing
 2022-10-15,3.16,No Change
 2022-10-22,2.6,Decreasing
 2022-10-29,2.45,Decreasing
@@ -52,7 +52,7 @@ week_end,ed_pct_covid,ed_trend
 2023-09-16,2.01,Increasing
 2023-09-23,2.21,Increasing
 2023-09-30,2.16,No Change
-2023-10-07,2.07,No Change
+2023-10-07,2.08,No Change
 2023-10-14,1.72,Decreasing
 2023-10-21,1.6,Decreasing
 2023-10-28,1.37,Decreasing
@@ -213,6 +213,7 @@ week_end,ed_pct_covid,ed_trend
 2026-10-17,0.43,No Change
 2026-10-24,0.4,No Change
 2026-10-31,0.5,No Change
-2026-11-07,0.6,Increasing
-2026-11-14,0.62,Increasing
-2026-11-21,0.66,Increasing
+2026-11-07,0.61,Increasing
+2026-11-14,0.63,Increasing
+2026-11-21,0.7,Increasing
+2026-11-28,0.82,Increasing
