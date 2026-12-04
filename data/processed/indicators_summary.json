@@ -2,11 +2,11 @@
   "heading": "Other Covid indicators",
   "sections": [
     {
-      "heading": "Massachusetts:",
+      "heading": "Massachusetts, week ending Nov. 28:",
       "lines": [
-        "Reported cases: 1,430, up from 1,332 (week ending Nov. 28)",
-        "ER visits with Covid: 0.82%, up from 0.70% (CDC trend: increasing) (week ending Nov. 28)",
-        "New hospital admissions: 69, down from 75 (week ending Nov. 21)"
+        "Reported cases: 1,430, up from 1,332",
+        "ER visits with Covid: 0.82%, up from 0.70% (CDC trend: increasing)",
+        "New hospital admissions: 140, up from 102"
       ],
       "source_note": "Sources: reported cases from the [Mass. Department of Public Health](https://www.mass.gov/info-details/covid-19-reporting); ER visits from the [CDC](https://data.cdc.gov/Public-Health-Surveillance/NSSP-Emergency-Department-Visit-Trajectories-by-St/rdmq-nq56); hospital admissions from the [CDC](https://data.cdc.gov/Public-Health-Surveillance/Weekly-Hospital-Respiratory-Data-HRD-Metrics-by-Ju/ua7e-t2fy)."
     },
@@ -53,11 +53,11 @@
     },
     {
       "source": "cdc_hosp",
-      "week_end": "2026-11-21",
+      "week_end": "2026-11-28",
       "measure": "hosp_admissions",
-      "current": 69,
-      "previous": 75,
-      "pct_hospitals_reporting": 40
+      "current": 140,
+      "previous": 102,
+      "pct_hospitals_reporting": 88.89
     },
     {
       "source": "dph",
@@ -74,5 +74,5 @@
       "tests": 188
     }
   ],
-  "generated": "2026-12-04T11:39:42Z"
+  "generated": "2026-12-04T22:09:29Z"
 }
