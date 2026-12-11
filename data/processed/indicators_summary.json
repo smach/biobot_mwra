@@ -4,17 +4,17 @@
     {
       "heading": "Massachusetts:",
       "lines": [
-        "Reported cases: 1,430, up from 1,332 (week ending Nov. 28)",
+        "Reported cases: 2,222, up from 1,442 (week ending Dec. 5)",
         "ER visits with Covid: 1.07%, up from 0.86% (CDC trend: increasing) (week ending Dec. 5)",
         "New hospital admissions: 140, up from 102 (week ending Nov. 28)"
       ],
       "source_note": "Sources: reported cases from the [Mass. Department of Public Health](https://www.mass.gov/info-details/covid-19-reporting); ER visits from the [CDC](https://data.cdc.gov/Public-Health-Surveillance/NSSP-Emergency-Department-Visit-Trajectories-by-St/rdmq-nq56); hospital admissions from the [CDC](https://data.cdc.gov/Public-Health-Surveillance/Weekly-Hospital-Respiratory-Data-HRD-Metrics-by-Ju/ua7e-t2fy)."
     },
     {
-      "heading": "Closer to home, week ending Nov. 28:",
+      "heading": "Closer to home, week ending Dec. 5:",
       "lines": [
-        "Middlesex County: 7.8% of tests positive, up from 6.1%",
-        "Framingham: 8 of 188 tests positive (4.3%)"
+        "Middlesex County: 10.1% of tests positive, up from 7.7%",
+        "Framingham: 29 of 272 tests positive (10.7%)"
       ],
       "source_note": "Source: [Mass. Department of Public Health](https://www.mass.gov/info-details/covid-19-reporting)."
     }
@@ -38,10 +38,10 @@
   "values": [
     {
       "source": "dph",
-      "week_end": "2026-11-28",
+      "week_end": "2026-12-05",
       "measure": "state_cases",
-      "current": 1430,
-      "previous": 1332
+      "current": 2222,
+      "previous": 1442
     },
     {
       "source": "cdc_ed",
@@ -61,18 +61,18 @@
     },
     {
       "source": "dph",
-      "week_end": "2026-11-28",
+      "week_end": "2026-12-05",
       "measure": "county_positivity_pct",
-      "current": 7.7931536780772,
-      "previous": 6.05302651325663
+      "current": 10.0719424460432,
+      "previous": 7.74800868935554
     },
     {
       "source": "dph",
-      "week_end": "2026-11-28",
+      "week_end": "2026-12-05",
       "measure": "town_tests",
-      "positive_tests": 8,
-      "tests": 188
+      "positive_tests": 29,
+      "tests": 272
     }
   ],
-  "generated": "2026-12-10T05:13:17Z"
+  "generated": "2026-12-11T07:16:35Z"
 }
