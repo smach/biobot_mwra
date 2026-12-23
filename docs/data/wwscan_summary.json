@@ -1,18 +1,18 @@
 {
-  "latest_date": "2026-12-16",
-  "latest_value": 461.5,
+  "latest_date": "2026-12-21",
+  "latest_value": 908.3,
   "level": "high",
   "level_source": "wastewaterscan",
   "trend": "none",
   "trend_significant": false,
-  "trend_p": 0.6601,
-  "trend_slope": 0.005,
-  "trend_as_of": "2026-12-16",
+  "trend_p": 0.4397,
+  "trend_slope": 0.0107,
+  "trend_as_of": "2026-12-21",
   "trend_source": "wastewaterscan",
-  "change_pct": 66,
-  "headline": "Up 66% in the last 21 days (not a statistically significant trend) and high concentration",
-  "change_text": "The average of the last 21 days is 496 (up 66% from 298 over the previous 21 days).",
+  "change_pct": 75,
+  "headline": "Up 75% in the last 21 days (not a statistically significant trend) and high concentration",
+  "change_text": "The average of the last 21 days is 609 (up 75% from 347 over the previous 21 days).",
   "tertile_33": 20.3318,
   "tertile_66": 105.4016,
-  "generated": "2026-12-19T17:09:40Z"
+  "generated": "2026-12-23T19:04:47Z"
 }
